@@ -34,6 +34,7 @@
         buildInputs = with pkgs; [
           spdlog
           fmt
+          ftxui
         ];
       };
     });

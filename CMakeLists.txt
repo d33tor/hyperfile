@@ -8,6 +8,7 @@ project(Hyperfile
 
 find_package(spdlog CONFIG REQUIRED)
 find_package(fmt CONFIG REQUIRED)
+find_package(ftxui CONFIG REQUIRED)
 
 add_executable(hyperfile
   src/main.cpp
@@ -16,6 +17,9 @@ add_executable(hyperfile
 target_link_libraries(hyperfile PRIVATE
   spdlog::spdlog
   fmt::fmt
+  ftxui::screen
+  ftxui::dom
+  ftxui::component
 )
 
 set_target_properties(hyperfile PROPERTIES
